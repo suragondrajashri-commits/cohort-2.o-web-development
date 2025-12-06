@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+html,
+body{
+   background-color: aliceblue;
+   height: 100%;
+   width: 100%;
+    
+}
+main{
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+button{
+    margin-top: 20px;
+    height: 40px;
+    width: 80px;
+    cursor: pointer;
+    font-size:20px;
+    border-radius: 10px;
+   
+
+}
+button.active {
+    scale:0.95;
+
+}
+
+
